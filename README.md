@@ -53,8 +53,8 @@ Gumroad Store: vaultkeeper117.gumroad.com
 Ko-fi: ko-fi.com/handlevaultofficial
 📄 License
 Distributed under the MIT License. See LICENSE for more information.
-© 2026 HandleVault / Crisp Suite.
 
 </div>
+© 2026 HandleVault / Crisp Suite.
 </details>
 </div>
